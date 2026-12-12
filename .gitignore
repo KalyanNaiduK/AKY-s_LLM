@@ -39,3 +39,6 @@ htmlcov/
 .idea/
 .DS_Store
 corpus_300mb.txt
+cleaned_text_latin.txt
+cleaned_text.txt
+encoded_text.bin
